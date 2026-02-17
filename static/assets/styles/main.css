@@ -1,0 +1,78 @@
+H2{
+    text-align: center;
+    background-color: antiquewhite;
+    color: azure;
+text-decoration: underline;
+    padding: 20px;
+}
+p{
+    font-family: "Droid Sans";
+    font-size: 30px;
+    margin:10px 10px; background-color: bisque;
+}
+
+        .navbar{
+           background-color: steelblue;
+           padding: 15px 30px;
+        }
+        .nav-menu{
+           list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            align-items: center;
+        }
+        .nav-link{
+          color: black;
+            text-decoration: none;
+          font-size: 30px;
+        }
+        .nav-link:hover{
+            background-color: rosybrown;
+            padding: 20px;
+            border-radius: 20px;
+        }
+        img{
+            border-radius: 15px;
+            padding: 30px;
+        }
+        iframe{
+            width: 100%;
+            display: block;
+            margin: auto;
+            padding: 20px 20px;
+            border-radius: 10px;
+        }
+        form{
+            max-width:400px;
+            width:100%;
+            margin:60px auto;
+
+        }
+                table {
+            border-collapse: collapse;
+            width: 80%;
+            margin: 20px auto;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+                body {
+            background-color: #f8f9fa;
+        }
+        .card {
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .card h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
